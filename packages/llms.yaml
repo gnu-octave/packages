@@ -24,6 +24,14 @@ maintainers:
 - name: "Andreas Bertsatos"
   contact: "abertsatos@biol.uoa.gr"
 versions:
+- id: "0.3.0"
+  date: "2026-12-02"
+  sha256: "3dd470f29131630bce21d6c62bafb98d7282e8231d0523f0522d61ddb56c7901"
+  url: "https://github.com/pr0m1th3as/octave-llms/releases/download/release-0.3.0/octave-llms-0.3.0.tar.gz"
+  depends:
+  - "octave (>= 11.1.0)"
+  - "datatypes (>= 1.6.3)"
+  - "pkg"
 - id: "0.2.1"
   date: "2026-08-24"
   sha256: "8767e81e1722e3a8e70ca491529ed4ecb2489b36c91d11a60bb019ad41788789"
