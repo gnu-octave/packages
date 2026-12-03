@@ -28,7 +28,7 @@ maintainers:
   contact: "john.donoghue@ieee.org"
 versions:
 - id: "2.0.13"
-  date: "2026-12-12"
+  date: "2026-12-02"
   sha256: "db690a43fe25f138f2e6df1b0bcbc3a903407886e1a99ca69353d79e28ad92ba"
   url: "https://github.com/gnu-octave/octave-audio/releases/download/release-2.0.13/audio-2.0.13.tar.gz"
   depends:
