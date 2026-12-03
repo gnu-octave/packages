@@ -27,6 +27,16 @@ maintainers:
 - name: "John Donoghue"
   contact: "john.donoghue@ieee.org"
 versions:
+- id: "2.0.13"
+  date: "2026-12-12"
+  sha256: "db690a43fe25f138f2e6df1b0bcbc3a903407886e1a99ca69353d79e28ad92ba"
+  url: "https://github.com/gnu-octave/octave-audio/releases/download/release-2.0.13/audio-2.0.13.tar.gz"
+  depends:
+  - "octave (>= 4.0.0)"
+  - "signal (>= 1.4.2)"
+  - "pkg"
+  ubuntu2604:
+  - "librtmidi-dev"
 - id: "2.0.12"
   date: "2026-06-16"
   sha256: "70aaf9a956f95584337009c2869b7dbb2ba0fb0c4a66521696dde0f879e4b028"
