@@ -1,0 +1,37 @@
+---
+layout: "package"
+permalink: "mclspl2/"
+description: >-
+  Convex Least Squares Programming (CLSP) at alpha = 1 without toolboxes: a
+  two-step estimator for underdetermined, ill-posed or constrained linear
+  systems (a pseudoinverse estimate projected onto bounds and constraints).
+  Octave implementation of rclsp 3.1.0 and pyclsp 5.1.0 at alpha = 1.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/econcz/mclspl2/blob/main/LICENSE"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/econcz/mclspl2/blob/main/CHANGELOG.md"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/econcz/mclspl2/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/econcz/mclspl2/blob/main/README.md"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/econcz/mclspl2/issues"
+maintainers:
+- name: "Ilya Bolotov"
+  contact:
+versions:
+- id: "1.0.0"
+  date: "2026-12-06"
+  sha256: "1fb082330dc7ac1ff3717cd36cb2e0111763cbb34de2f352f385969c884ab348"
+  url: "https://github.com/econcz/mclspl2/releases/download/v1.0.0/mclspl2-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+---
