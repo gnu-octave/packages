@@ -27,6 +27,14 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "1.1.2"
+  date: "2026-12-07"
+  sha256: "4bf8b64027a60e16428d66f1b1b3c6096ef48f967b015e67bae6d5645016eaa2"
+  url: "https://github.com/econcz/mlppinvl2/releases/download/v1.1.2/mlppinvl2-1.1.2.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.2)"
 - id: "1.1.1"
   date: "2026-12-07"
   sha256: "3336b371277ce0189cd1dfbfe6f0c71510e1a0356dec8387bb281d24ee1611a8"
