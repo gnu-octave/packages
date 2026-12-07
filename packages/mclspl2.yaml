@@ -27,6 +27,13 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "1.1.1"
+  date: "2026-12-07"
+  sha256: "a783338ffaa670c611c1a11d6fa34ceab2b731fb600ac528530ac8c63f2e8890"
+  url: "https://github.com/econcz/mclspl2/releases/download/v1.1.1/mclspl2-1.1.1.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
 - id: "1.1.0"
   date: "2026-12-07"
   sha256: "876216386bed0ae93102d69e2654aa8f672b192b1a0f57cd36b1804f88feccce"

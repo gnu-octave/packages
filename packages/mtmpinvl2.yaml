@@ -27,6 +27,14 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "1.1.1"
+  date: "2026-12-07"
+  sha256: "61db33cc82bdfcea8fb3083cf88d3b59bef6cb0a19973b886abac7d9e6eca052"
+  url: "https://github.com/econcz/mtmpinvl2/releases/download/v1.1.1/mtmpinvl2-1.1.1.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.1)"
 - id: "1.1.0"
   date: "2026-12-07"
   sha256: "cd4a038c1b5cddb69e9191edc0ecb575beff0ea8c0968fc5d911218af4427805"
