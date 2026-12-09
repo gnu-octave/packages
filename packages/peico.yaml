@@ -1,0 +1,45 @@
+---
+layout: "package"
+permalink: "peico/"
+description: >-
+  Peico - Dynamic Systems Simulator: block diagram editor and fast C++
+  engine for continuous, discrete and hybrid systems (en/es/it).
+icon: "https://raw.githubusercontent.com/carlosperezco/peico/main/doc/icon.png"
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/carlosperezco/peico/blob/main/COPYING"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/carlosperezco/peico/releases/"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/carlosperezco/peico/"
+- icon: "fas fa-globe"
+  label: "website"
+  url: "https://donatellatech.com/Peico/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://donatellatech.com/Peico/guide.php"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/carlosperezco/peico/issues"
+maintainers:
+- name: "Carlos N. Perez M."
+  contact: "carlos.perez_co@yahoo.com"
+versions:
+- id: "0.1.0"
+  date: "2026-12-03"
+  sha256: "d5771cabf237fdad4174740c7763bcb40064b99ae54b2c31982e47e7f84b1f10"
+  url: "https://github.com/carlosperezco/peico/archive/refs/tags/0.1.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+- id: "dev"
+  date:
+  sha256:
+  url: "https://github.com/carlosperezco/peico/archive/main.zip"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---
