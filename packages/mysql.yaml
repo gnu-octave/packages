@@ -24,6 +24,16 @@ maintainers:
 - name: "John Donoghue"
   contact: "john.donoghue@ieee.org"
 versions:
+- id: "0.0.2"
+  date: "2026-12-09"
+  sha256: "e56deb13f5ad6267c213f579cedb3855761ddb569080fe521a525daf4ba4473c"
+  url: "https://github.com/gnu-octave/octave-mysql/releases/download/v0.0.2/octave-mysql-0.0.2.tar.gz"
+  depends:
+  - "octave (>= 6.0.0)"
+  - "pkg"
+  - "datatypes (>= 1.6.3)"
+  ubuntu2604:
+  - "libmysqlclient-dev"
 - id: "0.0.1"
   date: "2026-05-23"
   sha256: "c59ae26728ac6d7c293c1b90ddb1e907b070e79cd82a2d2cd9c8cd92741678ac"
