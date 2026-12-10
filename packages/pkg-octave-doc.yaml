@@ -24,6 +24,13 @@ maintainers:
 - name: "Andreas Bertsatos"
   contact: "abertsatos@biol.uoa.gr"
 versions:
+- id: "0.8.7"
+  date: "2026-12-10"
+  sha256: "6827161c8bf7255fc08628b794fc6e851076cdf13bffb96d63441e2db2fdb953"
+  url: "https://github.com/gnu-octave/pkg-octave-doc/releases/download/release-0.8.7/pkg-octave-doc-0.8.7.tar.gz"
+  depends:
+  - "octave (>= 9.1.0)"
+  - "pkg"
 - id: "0.8.6"
   date: "2026-09-24"
   sha256: "6327dc9950310f68282b65dc023c6d0b6e92f3486729e2b205b1a634637b1a77"
