@@ -24,6 +24,17 @@ maintainers:
 - name: "John Donoghue"
   contact: "john.donoghue@ieee.org"
 versions:
+- id: "0.0.8"
+  date: "2026-12-10"
+  sha256: "82426aec0b3759e73a818ed773357d6120e137d199e2fe5d69b377dc6940fafc"
+  url: "https://github.com/gnu-octave/octave-odbc/releases/download/v0.0.8/octave-odbc-0.0.8.tar.gz"
+  depends:
+  - "octave (>= 6.0.0)"
+  - "pkg"
+  - "datatypes (>= 1.6.3)"
+  ubuntu2604:
+  - "unixodbc-dev"
+  - "libsqliteodbc"
 - id: "0.0.7"
   date: "2026-05-24"
   sha256: "ce5ee2b3c16c966a387ce1ada5852d55f5f7b5d01b803dc59be2c91737c4f043"
