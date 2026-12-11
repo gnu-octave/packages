@@ -1,0 +1,62 @@
+---
+layout: "package"
+permalink: "mtmpinvl2/"
+description: >-
+  Tabular Matrix Problems via Pseudoinverse Estimation (TMPinv) at alpha = 1:
+  estimates matrices from row and column totals and known cells (e.g. trade,
+  input-output and flow tables) by CLSP, built on mclspl2. Octave
+  implementation of rtmpinv 3.1.0 and pytmpinv 5.1.0 at alpha = 1.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/econcz/mtmpinvl2/blob/main/LICENSE"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/econcz/mtmpinvl2/blob/main/CHANGELOG.md"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/econcz/mtmpinvl2/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/econcz/mtmpinvl2/blob/main/README.md"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/econcz/mtmpinvl2/issues"
+maintainers:
+- name: "Ilya Bolotov"
+  contact:
+versions:
+- id: "1.1.2"
+  date: "2026-12-07"
+  sha256: "74774129ea05a3045cd99f76255cb2fabfb23d4a3021cfda6d4af3ceed68ba10"
+  url: "https://github.com/econcz/mtmpinvl2/releases/download/v1.1.2/mtmpinvl2-1.1.2.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.2)"
+- id: "1.1.1"
+  date: "2026-12-07"
+  sha256: "61db33cc82bdfcea8fb3083cf88d3b59bef6cb0a19973b886abac7d9e6eca052"
+  url: "https://github.com/econcz/mtmpinvl2/releases/download/v1.1.1/mtmpinvl2-1.1.1.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.1)"
+- id: "1.1.0"
+  date: "2026-12-07"
+  sha256: "cd4a038c1b5cddb69e9191edc0ecb575beff0ea8c0968fc5d911218af4427805"
+  url: "https://github.com/econcz/mtmpinvl2/releases/download/v1.1.0/mtmpinvl2-1.1.0.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.0)"
+- id: "1.0.0"
+  date: "2026-12-06"
+  sha256: "a4685e20d471bf6b1b1d1582261b2d995bc864e13904719a61c6769d2bff91a6"
+  url: "https://github.com/econcz/mtmpinvl2/releases/download/v1.0.0/mtmpinvl2-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.0.0)"
+---

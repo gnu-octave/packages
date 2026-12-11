@@ -1,0 +1,62 @@
+---
+layout: "package"
+permalink: "mlppinvl2/"
+description: >-
+  Linear Programming via Regularized Least Squares (LPPinv) at alpha = 1:
+  estimates linear programs with equality and inequality constraints and
+  bounds by CLSP, built on mclspl2. Octave implementation of rlppinv 3.1.0
+  and pylppinv 5.1.0 at alpha = 1.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/econcz/mlppinvl2/blob/main/LICENSE"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/econcz/mlppinvl2/blob/main/CHANGELOG.md"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/econcz/mlppinvl2/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/econcz/mlppinvl2/blob/main/README.md"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/econcz/mlppinvl2/issues"
+maintainers:
+- name: "Ilya Bolotov"
+  contact:
+versions:
+- id: "1.1.2"
+  date: "2026-12-07"
+  sha256: "4bf8b64027a60e16428d66f1b1b3c6096ef48f967b015e67bae6d5645016eaa2"
+  url: "https://github.com/econcz/mlppinvl2/releases/download/v1.1.2/mlppinvl2-1.1.2.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.2)"
+- id: "1.1.1"
+  date: "2026-12-07"
+  sha256: "3336b371277ce0189cd1dfbfe6f0c71510e1a0356dec8387bb281d24ee1611a8"
+  url: "https://github.com/econcz/mlppinvl2/releases/download/v1.1.1/mlppinvl2-1.1.1.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.1)"
+- id: "1.1.0"
+  date: "2026-12-07"
+  sha256: "43345ef995c6f9a6dd4f0b4a2bdea556cad09fae4b50a052b8e1b91e3f375d41"
+  url: "https://github.com/econcz/mlppinvl2/releases/download/v1.1.0/mlppinvl2-1.1.0.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.0)"
+- id: "1.0.0"
+  date: "2026-12-06"
+  sha256: "7e71f3f870b01774354fecec51c527c65660e64556ad9899078633b8f928a6ba"
+  url: "https://github.com/econcz/mlppinvl2/releases/download/v1.0.0/mlppinvl2-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.0.0)"
+---
