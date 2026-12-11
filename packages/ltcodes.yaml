@@ -1,0 +1,35 @@
+---
+layout: "package"
+permalink: "ltcodes/"
+description: >-
+  Validate Lithuanian personal codes, company codes, VAT numbers and IBANs,
+  and read the birth date from a personal code.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/ello-lithuania/ltcodes/blob/main/LICENSE"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/ello-lithuania/ltcodes/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/ello-lithuania/ltcodes/blob/main/octave/README.md"
+- icon: "fas fa-home"
+  label: "author's website"
+  url: "https://kokybiskasvetaine.lt/"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/ello-lithuania/ltcodes/issues"
+maintainers:
+- name: "Justas"
+  contact: "https://kokybiskasvetaine.lt/"
+versions:
+- id: "1.0.0"
+  date: "2026-12-11"
+  sha256: "97560ec2f556bcab77917d0f80bc34d9ef55cb6fdc0099572cafb43eba5355ec"
+  url: "https://raw.githubusercontent.com/ello-lithuania/ltcodes/06128538d1cdb20e3310f43b0b248b54ca04f1aa/octave/dist/ltcodes-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 6.1.0)"
+  - "pkg"
+---
