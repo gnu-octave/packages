@@ -1,0 +1,36 @@
+---
+layout: "package"
+permalink: "octave-blocks/"
+description: >-
+  Draw block diagrams, simulate continuous and discrete systems, and run
+  Octave functions inside models. Export supported models as C99.
+  The visual editor requires Qt. Version 0.9.0 is a release candidate.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "GPL-3.0-or-later"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/blob/main/COPYING"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/releases/"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/blob/v0.9.0/doc/USER_GUIDE.md"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/issues"
+maintainers:
+- name: "Shannon Ruan"
+  contact:
+versions:
+- id: "0.9.0"
+  date: "2026-11-30"
+  sha256: "8309951ec553f418b5ab73ac6f7c90bfd1d0bbb7388e4f5a09594fc9d230b1c7"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/releases/download/v0.9.0/octave-blocks-0.9.0.tar.gz"
+  depends:
+  - "octave (>= 11.1.0)"
+  - "pkg"
+---
