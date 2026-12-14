@@ -1,0 +1,37 @@
+---
+layout: "package"
+permalink: "mtmpinvi/"
+description: >-
+  Estimate matrices from row and column totals and known cells.
+  Supports prior values, bounds and callbacks before and after estimation.
+  The Octave package uses the Ridge backend (alpha = 1) from mtmpinvl2.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/econcz/mtmpinvi/blob/main/LICENSE"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/econcz/mtmpinvi/blob/main/CHANGELOG.md"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/econcz/mtmpinvi/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/econcz/mtmpinvi/blob/main/README.md"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/econcz/mtmpinvi/issues"
+maintainers:
+- name: "Ilya Bolotov"
+  contact:
+versions:
+- id: "1.1.3"
+  date: "2026-12-14"
+  sha256: "5273ca50a24a4896a1f43bdc0ecfba8e7b102fac109145c65355534e08b25d7b"
+  url: "https://github.com/econcz/mtmpinvi/releases/download/v1.1.3/mtmpinvi-1.1.3.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mtmpinvl2 (>= 1.1.2)"
+---
