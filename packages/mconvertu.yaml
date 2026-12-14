@@ -34,11 +34,4 @@ versions:
   depends:
   - "octave (>= 11.0.0)"
   - "pkg"
-- id: "1.1.0"
-  date: "2026-12-08"
-  sha256: "8850c2fa8c31c7f7a657712ad7bfd69fa35d95caa79fb90554b1662b9da0cf78"
-  url: "https://github.com/econcz/mconvertu/releases/download/v1.1.0/mconvertu-1.1.0.tar.gz"
-  depends:
-  - "octave (>= 11.0.0)"
-  - "pkg"
 ---
