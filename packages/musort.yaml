@@ -1,0 +1,36 @@
+---
+layout: "package"
+permalink: "musort/"
+description: >-
+  Stable sorting of scalar structs by multiple columns. Control the
+  placement of missing values and priority words, or sort a subset of
+  rows in place. Java is optional for locale-specific text ordering.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/econcz/musort/blob/main/LICENSE"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/econcz/musort/blob/main/CHANGELOG.md"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/econcz/musort/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/econcz/musort/blob/main/README.md"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/econcz/musort/issues"
+maintainers:
+- name: "Ilya Bolotov"
+  contact:
+versions:
+- id: "2.0.1"
+  date: "2026-12-14"
+  sha256: "4cc7afa97115b1466d459c824fc043c8c63488ee475e85c16fe605c804876c46"
+  url: "https://github.com/econcz/musort/releases/download/v2.0.1/musort-2.0.1.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+---
