@@ -8,7 +8,7 @@ description: >-
   in the header or in a column, two-row headers, missing-value codes,
   thousands separators and decimal commas, IMF WEO exports, SDMX files) and
   returns one row per unit and period. Octave version of the Stata command
-  xtimportu 2.0.0; needs no other package and no Java.
+  xtimportu 2.0.2; needs no other package and no Java.
 icon:
 links:
 - icon: "far fa-copyright"
@@ -30,10 +30,10 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
-- id: "2.0.0"
-  date: "2026-12-12"
-  sha256: "c35bb3a01ebe74dad42bc064e0c1ab37b660b69b0f0e8d45725dd635228e0022"
-  url: "https://github.com/econcz/mpanelimport/releases/download/v2.0.0/mpanelimport-2.0.0.tar.gz"
+- id: "2.0.2"
+  date: "2026-12-13"
+  sha256: "f2c40327d9a57cda8351dafcf6eb098862c8a5cb732a7431b8c7ecdcf90115d1"
+  url: "https://github.com/econcz/mpanelimport/releases/download/v2.0.2/mpanelimport-2.0.2.tar.gz"
   depends:
   - "octave (>= 11.0.0)"
   - "pkg"
