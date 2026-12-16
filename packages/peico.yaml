@@ -28,6 +28,13 @@ maintainers:
 - name: "Carlos N. Perez M."
   contact: "carlos.perez_co@yahoo.com"
 versions:
+- id: "0.1.1"
+  date: "2026-12-16"
+  sha256: "b3fe7928c895bd4355ff79e734c969e901350834e76b3c9748ca71069329f2b2"
+  url: "https://github.com/carlosperezco/peico/archive/refs/tags/0.1.1.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
 - id: "0.1.0"
   date: "2026-12-03"
   sha256: "d5771cabf237fdad4174740c7763bcb40064b99ae54b2c31982e47e7f84b1f10"
