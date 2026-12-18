@@ -26,6 +26,13 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "2.0.2"
+  date: "2026-12-16"
+  sha256: "5b3724028080a0e46757ec00ed252cc0fcee625c9115645dfebf1ff880055242"
+  url: "https://github.com/econcz/musort/releases/download/v2.0.2/musort-2.0.2.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
 - id: "2.0.1"
   date: "2026-12-14"
   sha256: "4cc7afa97115b1466d459c824fc043c8c63488ee475e85c16fe605c804876c46"
