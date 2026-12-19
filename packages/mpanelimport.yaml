@@ -1,0 +1,40 @@
+---
+layout: "package"
+permalink: "mpanelimport/"
+description: >-
+  Import of time series and panel data from non-trivial files: reads an Excel
+  sheet, a delimited text file or a Stata dataset whose layout the usual
+  readers do not turn into a panel (titles and notes around the data, periods
+  in the header or in a column, two-row headers, missing-value codes,
+  thousands separators and decimal commas, IMF WEO exports, SDMX files) and
+  returns one row per unit and period. Octave version of the Stata command
+  xtimportu 2.0.2; needs no other package and no Java.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/econcz/mpanelimport/blob/main/LICENSE"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/econcz/mpanelimport/blob/main/CHANGELOG.md"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/econcz/mpanelimport/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/econcz/mpanelimport/blob/main/README.md"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/econcz/mpanelimport/issues"
+maintainers:
+- name: "Ilya Bolotov"
+  contact:
+versions:
+- id: "2.0.2"
+  date: "2026-12-13"
+  sha256: "f2c40327d9a57cda8351dafcf6eb098862c8a5cb732a7431b8c7ecdcf90115d1"
+  url: "https://github.com/econcz/mpanelimport/releases/download/v2.0.2/mpanelimport-2.0.2.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+---
