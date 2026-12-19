@@ -1,0 +1,42 @@
+---
+layout: "package"
+permalink: "octavelearn/"
+description: >-
+  Scikit-learn-style machine learning estimators, composable ML Pipelines,
+  cross-validation, hyperparameter search, and metrics in pure GNU Octave.
+icon: "https://raw.githubusercontent.com/forgeboro/OctaveLearn/main/doc/icon.png"
+links:
+  - icon: "far fa-copyright"
+    label: "Apache-2.0"
+    url: "https://github.com/forgeboro/OctaveLearn/blob/main/COPYING"
+  - icon: "fas fa-rss"
+    label: "news"
+    url: "https://github.com/forgeboro/OctaveLearn/blob/main/NEWS"
+  - icon: "fas fa-code-branch"
+    label: "repository"
+    url: "https://github.com/forgeboro/OctaveLearn/"
+  - icon: "fas fa-book"
+    label: "package documentation"
+    url: "https://forgecurves.com/scikit-learn-for-octave"
+  - icon: "fas fa-bug"
+    label: "report a problem"
+    url: "https://github.com/forgeboro/OctaveLearn/issues"
+maintainers:
+  - name: "Ascander Suarez"
+    contact: "support@forgeboro.com"
+versions:
+  - id: "1.0.0"
+    date: "2026-12-10"
+    sha256: "b995fff09cf3eebc356f7c121614fcad71d344235e266490abbaba4cab6dfa94"
+    url: "https://github.com/forgeboro/OctaveLearn/releases/download/v1.0.0/octavelearn-1.0.0.tar.gz"
+    depends:
+      - "octave (>= 6.0.0)"
+      - "pkg"
+  - id: "dev"
+    date:
+    sha256:
+    url: "https://github.com/forgeboro/OctaveLearn/archive/main.zip"
+    depends:
+      - "octave (>= 6.0.0)"
+      - "pkg"
+---
