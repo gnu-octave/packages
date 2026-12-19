@@ -1,0 +1,39 @@
+---
+layout: "package"
+permalink: "paymos/"
+description: >-
+  Pure GNU Octave client for the Paymos custodial crypto payment gateway API
+  (canonical HMAC-SHA256 request signing, offline X-Webhook-Signature
+  verification, invoice and balance helpers, and asset/network/fiat metadata).
+icon: "https://raw.githubusercontent.com/Paymos-labs/octave-paymos/main/doc/icon.png"
+links:
+- icon: "far fa-copyright"
+  label: "GPL-3.0-or-later"
+  url: "https://github.com/Paymos-labs/octave-paymos/blob/main/COPYING"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/Paymos-labs/octave-paymos/releases"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/Paymos-labs/octave-paymos/"
+- icon: "fas fa-globe"
+  label: "website"
+  url: "https://paymos.io"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://paymos.io/docs/server-sdks"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/Paymos-labs/octave-paymos/issues"
+maintainers:
+- name: "Alex Volkov"
+  contact: "alex@paymos.io"
+versions:
+- id: "1.0.0"
+  date: "2026-12-14"
+  sha256: "8f78dcde51746a90be7ebac8b03f29757bd2308f963eab6dac860e3167edf2ed"
+  url: "https://github.com/Paymos-labs/octave-paymos/releases/download/v1.0.0/paymos-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---
