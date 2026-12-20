@@ -5,7 +5,7 @@ description: >-
   From/to classification converter: converts text into a target
   classification with a JSON mapping of regular expressions, e.g., country
   names and ISO 3166-1 codes into codes or names in other languages. Python
-  re patterns are translated for PCRE2. Octave version of pyconvertu 1.2.2.
+  re patterns are translated for PCRE2. Octave version of pyconvertu 1.2.4.
 icon:
 links:
 - icon: "far fa-copyright"
@@ -27,6 +27,13 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "1.1.4"
+  date: "2026-12-20"
+  sha256: "d037632e266596649b6ab866903bd93c697ca2b648452dbe9f0104a670263ca4"
+  url: "https://github.com/econcz/mconvertu/releases/download/v1.1.4/mconvertu-1.1.4.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
 - id: "1.1.2"
   date: "2026-12-14"
   sha256: "70db802ddcdcf83ba5fcc4506a65c6c31e00f3c7a8eab77886175d5acd5406af"
