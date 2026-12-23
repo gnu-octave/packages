@@ -33,6 +33,7 @@ versions:
   - "datatypes (>= 1.6.3)"
   - "pkg"
   ubuntu2604:
+  - "libarrow-dev"
   - "libparquet-dev"
   - "libarrow-compute-dev"
 ---
