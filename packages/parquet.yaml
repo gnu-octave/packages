@@ -35,5 +35,4 @@ versions:
   ubuntu2604:
   - "libarrow-dev"
   - "libparquet-dev"
-  - "libarrow-compute-dev"
 ---
