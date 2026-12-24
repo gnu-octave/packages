@@ -3,7 +3,7 @@ layout: "package"
 permalink: "parquet/"
 description: >-
   Basic Octave implementation of the Parquet toolkit
-icon: "https://github.com/gnu-octave/octave-parquet/assets/pkg.png"
+icon: "https://gnu-octave.github.io/octave-parquet/assets/pkg.png"
 links:
 - icon: "far fa-copyright"
   label: "GPL-3.0-or-later"
