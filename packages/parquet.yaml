@@ -24,6 +24,17 @@ maintainers:
 - name: "John Donoghue"
   contact: "john.donoghue@ieee.org"
 versions:
+- id: "0.0.3"
+  date: "2026-12-26"
+  sha256: "3c9721f615846ee7857a19f7744287039adf3c6fd78b5ab9352b9653e194b857"
+  url: "https://github.com/gnu-octave/octave-parquet/releases/download/v0.0.3/octave-parquet-0.0.3.tar.gz"
+  depends:
+  - "octave (>= 6.0.0)"
+  - "datatypes (>= 1.6.3)"
+  - "pkg"
+  ubuntu2604:
+  - "libarrow-dev"
+  - "libparquet-dev"
 - id: "0.0.2"
   date: "2026-12-23"
   sha256: "b88524c262ae7f371b16344e1f7fb6112cb91067017b09f5e4eb6bbb6219d63f"
