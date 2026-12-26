@@ -29,6 +29,13 @@ maintainers:
 - name: "AxisVela"
   contact: "han.hhuiwen@gmail.com"
 versions:
+- id: "0.22.0"
+  date: "2026-12-26"
+  sha256: "635c9ea79a20bd25f0d3cfa0546d5eeee7a006b53782500da43e7cdbb5ac2622"
+  url: "https://github.com/axisvela/praxo-core/releases/download/octave/v0.22.0/praxo-core-0.22.0.tar.gz"
+  depends:
+  - "octave (>= 7.0.0)"
+  - "pkg"
 - id: "0.21.0"
   date: "2026-12-23"
   sha256: "b1bd16846e20edd4cdcd74c1de23e8bb833a35e656401ec1366c0b7c1fb3734a"
