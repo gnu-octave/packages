@@ -1,0 +1,36 @@
+---
+layout: "package"
+permalink: "camp-battery/"
+description: >-
+  Work out how much energy a camping battery holds, how much a cool box,
+  lights and chargers use in a day, and how many days the battery lasts with
+  or without a solar panel.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/ello-lithuania/camp-battery/blob/main/LICENSE"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/ello-lithuania/camp-battery/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/ello-lithuania/camp-battery/blob/main/octave/README.md"
+- icon: "fas fa-home"
+  label: "author's website"
+  url: "https://aktyviam.lt/"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/ello-lithuania/camp-battery/issues"
+maintainers:
+- name: "Justas Arbatauskis"
+  contact: "https://aktyviam.lt/"
+versions:
+- id: "1.0.0"
+  date: "2026-12-27"
+  sha256: "97efb807c8ebce6c37663170e09dec94b73e76c1b20fa06c8424b8ed7ffa6ece"
+  url: "https://raw.githubusercontent.com/ello-lithuania/camp-battery/575905bdf0b78bb28a012a8bf50472028f5c79ca/octave/dist/camp-battery-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---
