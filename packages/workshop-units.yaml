@@ -1,0 +1,36 @@
+---
+layout: "package"
+permalink: "workshop-units/"
+description: >-
+  Convert torque, pressure, air flow, power, mass and length between the
+  metric and imperial units printed on tools, and find the nearest inch
+  fraction for a size in millimetres.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/ello-lithuania/workshop-units/blob/main/LICENSE"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/ello-lithuania/workshop-units/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/ello-lithuania/workshop-units/blob/main/octave/README.md"
+- icon: "fas fa-home"
+  label: "author's website"
+  url: "https://dirbtuvems.lt/"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/ello-lithuania/workshop-units/issues"
+maintainers:
+- name: "Justas Arbatauskis"
+  contact: "https://dirbtuvems.lt/"
+versions:
+- id: "1.0.0"
+  date: "2026-12-27"
+  sha256: "e628afc07a3aee0a372624e63714049a544aaef51d39f94986573da0b93abfd1"
+  url: "https://raw.githubusercontent.com/ello-lithuania/workshop-units/f9e5487b56f126885c21f7efafaf34278cc37fb9/octave/dist/workshop-units-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---

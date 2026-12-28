@@ -1,0 +1,36 @@
+---
+layout: "package"
+permalink: "appliance-cost/"
+description: >-
+  Calculate how much electricity a home appliance uses, what it costs in a
+  day, week, month and year, and when a more efficient model pays for
+  itself.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/ello-lithuania/appliance-cost/blob/main/LICENSE"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/ello-lithuania/appliance-cost/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/ello-lithuania/appliance-cost/blob/main/octave/README.md"
+- icon: "fas fa-home"
+  label: "author's website"
+  url: "https://buiciai.lt/"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/ello-lithuania/appliance-cost/issues"
+maintainers:
+- name: "Justas Arbatauskis"
+  contact: "https://buiciai.lt/"
+versions:
+- id: "1.0.0"
+  date: "2026-12-27"
+  sha256: "9133e5be36dc0cc09bb3debc1af1ac1bc296b8780a7e4d05d76ad7740ec4e6ce"
+  url: "https://raw.githubusercontent.com/ello-lithuania/appliance-cost/39eb703db85633ebcd89f90e97850bdb17301a6d/octave/dist/appliance-cost-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---

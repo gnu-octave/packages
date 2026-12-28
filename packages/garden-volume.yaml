@@ -1,0 +1,36 @@
+---
+layout: "package"
+permalink: "garden-volume/"
+description: >-
+  Calculate how many litres of soil, compost or mulch a rectangular bed, a
+  round bed or a tapered pot needs, how many bags to buy and what area an
+  amount covers.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/ello-lithuania/garden-volume/blob/main/LICENSE"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/ello-lithuania/garden-volume/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/ello-lithuania/garden-volume/blob/main/octave/README.md"
+- icon: "fas fa-home"
+  label: "author's website"
+  url: "https://sodybai.lt/"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/ello-lithuania/garden-volume/issues"
+maintainers:
+- name: "Justas Arbatauskis"
+  contact: "https://sodybai.lt/"
+versions:
+- id: "1.0.0"
+  date: "2026-12-27"
+  sha256: "ffab1f5f0e35f3475aea9342a9a8eca326db74c8ce526322d97ff52a1127a54f"
+  url: "https://raw.githubusercontent.com/ello-lithuania/garden-volume/2df908d19829d7ec76a8247fe032db4f8cd24f41/octave/dist/garden-volume-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---
