@@ -34,6 +34,13 @@ maintainers:
 - name: "Charles Karney"
   contact: "karney@alum.mit.edu"
 versions:
+- id: "2.6"
+  date: "2026-12-26"
+  sha256: "6c28b15a071d06b3e15a8dc8ea9eca016f03e4caa9a6cc613b909a02a78b2701"
+  url: "https://sourceforge.net/projects/geographiclib/files/distrib-Octave/geographiclib-octave-2.6.tar.gz"
+  depends:
+  - "octave (>= 4.0.0)"
+  - "pkg"
 - id: "2.5"
   date: "2025-11-07"
   sha256: "9b9c6c74a42c89e6d183b7e227216f2f78ae0f4086d2a168590ba43bbdf6e6e2"
