@@ -6,7 +6,7 @@ description: >-
   estimates linear programs with equality and inequality constraints and
   bounds by CLSP, built on mclspl2. Octave implementation of rlppinv 3.1.0
   and pylppinv 5.1.0 at alpha = 1.
-icon:
+icon: "https://raw.githubusercontent.com/econcz/mlppinvl2/main/doc/mlppinvl2.png"
 links:
 - icon: "far fa-copyright"
   label: "MIT"
@@ -27,6 +27,14 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "1.1.4"
+  date: "2026-12-28"
+  sha256: "777ea09ed55c553cb29a91b198e0ceb27ace0e94db87c4e598ef515b52ad7c04"
+  url: "https://github.com/econcz/mlppinvl2/releases/download/v1.1.4/mlppinvl2-1.1.4.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.2)"
 - id: "1.1.2"
   date: "2026-12-07"
   sha256: "4bf8b64027a60e16428d66f1b1b3c6096ef48f967b015e67bae6d5645016eaa2"

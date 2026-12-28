@@ -6,7 +6,7 @@ description: >-
   two-step estimator for underdetermined, ill-posed or constrained linear
   systems (a pseudoinverse estimate projected onto bounds and constraints).
   Octave implementation of rclsp 3.1.0 and pyclsp 5.1.0 at alpha = 1.
-icon:
+icon: "https://raw.githubusercontent.com/econcz/mclspl2/main/doc/mclspl2.png"
 links:
 - icon: "far fa-copyright"
   label: "MIT"
@@ -27,6 +27,13 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "1.1.4"
+  date: "2026-12-28"
+  sha256: "4c36f5d53396c1af5a3da4cb43ebc314593a6a035f1c036ee7916d8889142c8c"
+  url: "https://github.com/econcz/mclspl2/releases/download/v1.1.4/mclspl2-1.1.4.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
 - id: "1.1.2"
   date: "2026-12-07"
   sha256: "f09611c5ec416f78dda113bd08f6a88597699d2406cd59b897947fe4dcb15c38"

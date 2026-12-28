@@ -5,7 +5,7 @@ description: >-
   Stable sorting of scalar structs by multiple columns. Control the
   placement of missing values and priority words, or sort a subset of
   rows in place. Java is optional for locale-specific text ordering.
-icon:
+icon: "https://raw.githubusercontent.com/econcz/musort/main/doc/musort.png"
 links:
 - icon: "far fa-copyright"
   label: "MIT"
@@ -26,6 +26,13 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "2.0.4"
+  date: "2026-12-28"
+  sha256: "d19887cb02752277e464e59bdbb42a3bbfb801ad5fd3ce95fe4548d938b186ba"
+  url: "https://github.com/econcz/musort/releases/download/v2.0.4/musort-2.0.4.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
 - id: "2.0.2"
   date: "2026-12-16"
   sha256: "5b3724028080a0e46757ec00ed252cc0fcee625c9115645dfebf1ff880055242"

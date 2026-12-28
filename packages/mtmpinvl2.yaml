@@ -6,7 +6,7 @@ description: >-
   estimates matrices from row and column totals and known cells (e.g. trade,
   input-output and flow tables) by CLSP, built on mclspl2. Octave
   implementation of rtmpinv 3.1.0 and pytmpinv 5.1.0 at alpha = 1.
-icon:
+icon: "https://raw.githubusercontent.com/econcz/mtmpinvl2/main/doc/mtmpinvl2.png"
 links:
 - icon: "far fa-copyright"
   label: "MIT"
@@ -27,6 +27,14 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "1.1.4"
+  date: "2026-12-28"
+  sha256: "a80c772785e957c53871d2e84044a6e2a6753c12e1b2d57bacb512b77b607429"
+  url: "https://github.com/econcz/mtmpinvl2/releases/download/v1.1.4/mtmpinvl2-1.1.4.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
+  - "mclspl2 (>= 1.1.2)"
 - id: "1.1.2"
   date: "2026-12-07"
   sha256: "74774129ea05a3045cd99f76255cb2fabfb23d4a3021cfda6d4af3ceed68ba10"
