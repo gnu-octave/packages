@@ -9,7 +9,7 @@ description: >-
   thousands separators and decimal commas, IMF WEO exports, SDMX files) and
   returns one row per unit and period. Octave version of the Stata command
   xtimportu 2.0.2; needs no other package and no Java.
-icon:
+icon: "https://raw.githubusercontent.com/econcz/mpanelimport/main/doc/mpanelimport.png"
 links:
 - icon: "far fa-copyright"
   label: "MIT"
@@ -30,6 +30,13 @@ maintainers:
 - name: "Ilya Bolotov"
   contact:
 versions:
+- id: "2.0.4"
+  date: "2026-12-28"
+  sha256: "b2dafc4bdca5a1a5071c094744087a3bc2160626f1323bdc506cba701d2a1aa5"
+  url: "https://github.com/econcz/mpanelimport/releases/download/v2.0.4/mpanelimport-2.0.4.tar.gz"
+  depends:
+  - "octave (>= 11.0.0)"
+  - "pkg"
 - id: "2.0.2"
   date: "2026-12-13"
   sha256: "f2c40327d9a57cda8351dafcf6eb098862c8a5cb732a7431b8c7ecdcf90115d1"
