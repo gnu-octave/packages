@@ -1,0 +1,31 @@
+---
+layout: "package"
+permalink: "paircal/"
+description: >-
+  Evaluate paired score forecasts with fractional outcomes, calibration bins
+  and event-balanced squared loss comparisons.
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/poyeshsoftware/paircal/blob/main/COPYING"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/poyeshsoftware/paircal"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/poyeshsoftware/paircal#readme"
+- icon: "fas fa-bug"
+  label: "report problem"
+  url: "https://github.com/poyeshsoftware/paircal/issues"
+maintainers:
+- name: "Peyman GhaderKourehpaz"
+  contact: "poyeshsoftware@gmail.com"
+versions:
+- id: "0.1.1"
+  date: "2026-12-22"
+  sha256: "4cc53d29659646fd4fb119e77f52f5fdb670ceae7e1465d72d2f8c7ff2d64ade"
+  url: "https://github.com/poyeshsoftware/paircal/releases/download/v0.1.1/paircal-0.1.1.tar.gz"
+  depends:
+  - "octave (>= 6.1.0)"
+  - "pkg"
+---
