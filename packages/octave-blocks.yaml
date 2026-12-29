@@ -18,7 +18,7 @@ links:
   url: "https://github.com/ShannoonRuaaa/octave-blocks/"
 - icon: "fas fa-book"
   label: "package documentation"
-  url: "https://github.com/ShannoonRuaaa/octave-blocks/blob/v1.0.0/doc/USER_GUIDE.md"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/blob/v1.1.0/doc/USER_GUIDE.md"
 - icon: "fas fa-bug"
   label: "report a problem"
   url: "https://github.com/ShannoonRuaaa/octave-blocks/issues"
@@ -26,6 +26,13 @@ maintainers:
 - name: "Shannon Ruan"
   contact:
 versions:
+- id: "1.1.0"
+  date: "2026-12-29"
+  sha256: "04af0bcb005572c16ff5628b64d1ebb0ec1267bb51925316f8f849be27fb2995"
+  url: "https://github.com/ShannoonRuaaa/octave-blocks/releases/download/v1.1.0/octave-blocks-1.1.0.tar.gz"
+  depends:
+  - "octave (>= 11.1.0)"
+  - "pkg"
 - id: "1.0.0"
   date: "2026-12-14"
   sha256: "da5012f906af09edd9ad02066b1e9d8960f8a5750d9883f3bf8094d96930345f"
