@@ -1,0 +1,40 @@
+---
+layout: "package"
+permalink: "arabic-text/"
+description: >-
+  Joins and orders Arabic letters, so that titles, labels, and legends of a plot
+  can be read, and makes different spellings of one Arabic word equal for
+  searching, grouping, and joining tables.  Also digits, vowel signs, and letter
+  counts.  Six functions in m-files, nothing to compile.
+icon: "https://raw.githubusercontent.com/arabybot/octave-arabic-text/main/doc/icon.png"
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/arabybot/octave-arabic-text/blob/main/COPYING"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/arabybot/octave-arabic-text/releases/"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/arabybot/octave-arabic-text/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/arabybot/octave-arabic-text/blob/main/README.md"
+- icon: "fas fa-globe"
+  label: "website"
+  url: "https://arabybot.com/open-source?lang=en"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/arabybot/octave-arabic-text/issues"
+maintainers:
+- name: "ArabyBot"
+  contact: "support@arabybot.com"
+versions:
+- id: "1.0.0"
+  date: "2026-12-30"
+  sha256: "315f27863c757ef965c4a2921e7748988e2f4be65532bb1deea969c3691089c9"
+  url: "https://github.com/arabybot/octave-arabic-text/archive/refs/tags/v1.0.0.tar.gz"
+  depends:
+  - "octave (>= 6.1.0)"
+  - "pkg"
+---

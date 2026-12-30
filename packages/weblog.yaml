@@ -1,0 +1,40 @@
+---
+layout: "package"
+permalink: "weblog/"
+description: >-
+  Reads the access log of Apache, Nginx, or LiteSpeed into columns, counts
+  pages, addresses, and errors, finds the busiest minute, tells robots from
+  people, and gives the number of PHP workers that a peak needs (Erlang C).
+  Eight functions in m-files, nothing to compile.
+icon: "https://raw.githubusercontent.com/arabyhost/octave-weblog/main/doc/icon.png"
+links:
+- icon: "far fa-copyright"
+  label: "MIT"
+  url: "https://github.com/arabyhost/octave-weblog/blob/main/COPYING"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/arabyhost/octave-weblog/releases/"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/arabyhost/octave-weblog/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/arabyhost/octave-weblog/blob/main/README.md"
+- icon: "fas fa-globe"
+  label: "website"
+  url: "https://arabyhost.com/en/open-source/"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/arabyhost/octave-weblog/issues"
+maintainers:
+- name: "ArabyHost"
+  contact: "support@arabyhost.com"
+versions:
+- id: "1.0.0"
+  date: "2026-12-30"
+  sha256: "dbc2d1a129d43031b674d8969af669d5ef9d7bd4dbf63dcc776b28045d5272db"
+  url: "https://github.com/arabyhost/octave-weblog/archive/refs/tags/v1.0.0.tar.gz"
+  depends:
+  - "octave (>= 6.1.0)"
+  - "pkg"
+---
