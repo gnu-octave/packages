@@ -1,0 +1,35 @@
+---
+layout: "package"
+permalink: "lt-namedays/"
+description: >-
+  Look up whose name day it is in Lithuania today or on any date, find the
+  days of a name and the date of its next name day.
+icon:
+links:
+- icon: "far fa-copyright"
+  label: "MIT (code), CC BY-SA 4.0 (calendar)"
+  url: "https://github.com/ello-lithuania/octave-lt-namedays/blob/main/lt-namedays/COPYING"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/ello-lithuania/octave-lt-namedays/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/ello-lithuania/octave-lt-namedays/blob/main/README.md"
+- icon: "fas fa-home"
+  label: "author's website"
+  url: "https://dovanasuvardu.lt/"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/ello-lithuania/octave-lt-namedays/issues"
+maintainers:
+- name: "Justas Arbatauskis"
+  contact: "https://dovanasuvardu.lt/"
+versions:
+- id: "1.0.0"
+  date: "2027-01-01"
+  sha256: "37341dc8246a375a2bd6e54a75dedefe0961fe086872f85a13b477708f022ff6"
+  url: "https://raw.githubusercontent.com/ello-lithuania/octave-lt-namedays/7d59c849f2ba929fcf31ac70d891e0bc37bd5495/dist/lt-namedays-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---
