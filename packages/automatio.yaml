@@ -1,0 +1,41 @@
+---
+layout: "package"
+permalink: "automatio/"
+description: >-
+  Ask a question on the web and get values to calculate with: one vector for
+  each column you name, with the addresses of the sources.  A large language
+  model at automatio.ai searches the web and answers.  Each answer is kept in a
+  file, so a script gives the same result the next time.  Needs an API key from
+  automatio.ai.
+icon: "https://raw.githubusercontent.com/automatio-co/automatio-octave/main/docs/icon.png"
+links:
+- icon: "far fa-copyright"
+  label: "GPL-3.0-or-later"
+  url: "https://github.com/automatio-co/automatio-octave/blob/main/COPYING"
+- icon: "fas fa-rss"
+  label: "news"
+  url: "https://github.com/automatio-co/automatio-octave/releases/"
+- icon: "fas fa-code-branch"
+  label: "repository"
+  url: "https://github.com/automatio-co/automatio-octave/"
+- icon: "fas fa-book"
+  label: "package documentation"
+  url: "https://github.com/automatio-co/automatio-octave/blob/main/README.md"
+- icon: "fas fa-home"
+  label: "automatio.ai"
+  url: "https://automatio.ai"
+- icon: "fas fa-bug"
+  label: "report a problem"
+  url: "https://github.com/automatio-co/automatio-octave/issues"
+maintainers:
+- name: "Automatio"
+  contact: "support@automatio.ai"
+versions:
+- id: "1.0.0"
+  date: "2027-01-01"
+  sha256: "be1b6ce51110686ca8b188a785d106ee0bdfc1693dd29c20692e04522353c7dc"
+  url: "https://github.com/automatio-co/automatio-octave/releases/download/v1.0.0/automatio-1.0.0.tar.gz"
+  depends:
+  - "octave (>= 7.1.0)"
+  - "pkg"
+---
